@@ -1,0 +1,80 @@
+# Hyprland core
+hyprland
+hyprlock
+hyprsunset
+hyprpicker
+xdg-desktop-portal-hyprland
+aquamarine
+
+# Wallpaper
+swww
+
+# Terminal
+kitty
+alacritty
+foot
+
+# Status bar
+waybar
+
+# Application launchers
+rofi-wayland
+wofi
+fuzzel
+
+# Notifications
+swaync
+dunst
+
+# OSD
+swayosd
+
+# Logout
+wlogout
+
+# Utilities
+grim
+slurp
+wl-clipboard
+brightnessctl
+playerctl
+wf-recorder
+swayimg
+
+# File manager
+thunar
+
+# System
+polkit-gnome
+network-manager-applet
+blueman
+pavucontrol
+syncthing
+
+# Shell
+zsh
+fish
+
+# Neovim
+neovim
+
+# Fonts (from Fedora repos)
+fontawesome-fonts
+google-noto-fonts-common
+google-noto-sans-fonts
+fira-code-fonts
+jetbrains-mono-fonts
+
+# GTK theming
+adw-gtk3-theme
+nwg-look
+papirus-icon-theme
+breeze-icon-theme
+breeze-cursor-theme
+
+# Cursor
+catppuccin-cursor-theme
+
+# Additional
+xwayland
+bat

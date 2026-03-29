@@ -1,0 +1,329 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Liga Comic Mono;
+  font-weight: bold;
+  font-size: 18px;
+  background-color: #1a1c2b; /* Reduced opacity background */ 
+}
+
+.modules-right {
+  /* background-color: #1a1c2b; */
+  border-radius: 5px 0px 0px 5px;
+}
+
+window#waybar {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+#custom-launcher {
+  font-size: 35px;
+  color: #00bfff;
+  padding-right: 10px;
+  background-color: #1a1c2b;
+}
+
+/* #cpu, */
+/* #memory */
+/* #temperature{ */
+/*   font-size: 15px; */
+/*   margin-top: 5px; */
+/*   margin-bottom: 5px; */
+/*   background-color: #2a2d45; */
+/* } */
+/**/
+/* #cpu { */
+/*   color: #eed49f; */
+/*   padding: 0px 10px 0px 12px; */
+/*   border-radius: 5px 0px 0px 5px; */
+/* } */
+/**/
+/* #memory { */
+/*   color: #a6da95; */
+/*   padding: 0px 10px 0px 0px; */
+/* } */
+/**/
+/* #temperature { */
+/*   color: #8aadf4; */
+/*   padding: 0px 12px 0px 0px; */
+/*   border-radius: 0px 5px 5px 0px; */
+/* } */
+
+#cpu,
+#memory,
+#temperature {
+  font-size: 18px;
+  background: #2a2d45;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+#cpu {
+  color: #eed49f;
+  padding: 0px 10px 0px 12px;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#memory {
+  color: #a6da95;
+  padding: 0px 10px 0px 0px;
+}
+
+#temperature {
+  color: #8aadf4;
+  padding: 0px 12px 0px 0px;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#custom-window-name {
+  color: #68b0d6;
+  margin-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-pacman-update-icon {
+  background-color: #68b0d6;
+  color: #181926;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#custom-pacman-update {
+  color: #8bd5ca;
+  margin: 5px 10px 5px 0px;
+}
+
+/* Основні стилі для воркспейсів */
+#workspaces {
+  background-color: transparent;
+  margin: 5px 0;
+}
+
+/* Базовий стиль — порожні воркспейси (рожевий) */
+#workspaces button {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 0 8px;
+  min-width: 30px;
+  color: #f5c2e7;
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  outline: none;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+/* При наведенні */
+#workspaces button:hover {
+  background-color: transparent;
+  box-shadow: inset 0 -3px 0 0 rgba(255, 255, 255, 0.3);
+  text-shadow: inherit;
+  border: none;
+  outline: none;
+}
+
+/* Воркспейси з вікнами — синій (не порожні і не активні) */
+#workspaces button:not(.empty):not(.active) {
+  color: #8aadf4;
+  background-color: transparent;
+  border-bottom: 3px solid transparent;
+}
+
+/* Активний воркспейс — фіолетовий з підкресленням (завжди перемагає) */
+#workspaces button.active,
+#workspaces button.active:not(.empty),
+#workspaces button.active.empty {
+  color: #c6a0f6;
+  background-color: rgba(198, 160, 246, 0.1);
+  border-bottom: 3px solid #c6a0f6;
+  border-radius: 0;
+  font-weight: bold;
+}
+
+/* Важливі повідомлення */
+#workspaces button.urgent {
+  color: #ed8796;
+  background-color: #2a2d45;
+  border-bottom: 3px solid #ed8796;
+}
+
+
+#battery,
+#custom-layout {
+  color: #a6da95;
+  font-size: 18px;
+  background-color: #2a2d45;
+  padding: 0px 10px 0px 10px;
+  margin: 5px 5px 5px 0px;
+  border-radius: 5px;
+}
+
+#battery {
+  margin-right: 0;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#custom-layout {
+  margin-left: 0;
+  border-radius: 0px 5px 5px 0px;
+  letter-spacing: 0.05em;
+}
+
+#battery.warning {
+  color: #eed49f;
+  background-color: #3a3d55;
+}
+
+#battery.critical {
+  color: #ed8796;
+  background-color: #4a2d45;
+  animation: blink 0.5s linear infinite;
+}
+
+#battery.charging {
+  color: #8bd5ca;
+  background-color: #2a3d45;
+}
+
+@keyframes blink {
+  to {
+    background-color: #5a3d55;
+  }
+}
+
+#pulseaudio,
+#backlight {
+  font-size: 18px;
+  background-color: #2a2d45;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+#backlight {
+  color: #eed49f;
+  padding: 0px 10px 0px 10px;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#pulseaudio {
+  color: #91d7e3;
+  padding: 0px 10px 0px 0px;
+  border-radius: 0px 0px 0px 0px;
+}
+
+#language {
+  color: #f5c2e7;
+  background-color: #2a2d45;
+  padding: 0px 10px 0px 0px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 0px 5px 5px 0px;
+  font-weight: bold;
+}
+
+#custom-right-arr {
+  color: #8aadf4;
+  background-color: #1a1c2b;
+}
+
+#custom-pacman {
+  color: #68b0d6;
+  background-color: #1a1c2b;
+}
+
+#network {
+  color: #c6a0f6;
+  margin-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-dot {
+  color: #6e738d;
+  padding-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-dot-alt {
+  color: #a5adcb;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#disk {
+  color: #68b0d6;
+  background-color: #1a1c2b;
+}
+
+#custom-clock-icon {
+  color: #cad3f5;
+  padding-left: 10px;
+  padding-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#clock {
+  color: #cad3f5;
+  padding-right: 5px;
+  font-size: 18px;
+}
+
+#custom-date-icon {
+  color: #8aadf4;
+  padding-left: 10px;
+  padding-right: 5px;
+}
+
+#clock.date {
+  color: #8aadf4;
+  padding-right: 10px;
+  font-size: 18px;
+}
+
+#custom-filler {
+  color: #6e738d;
+  padding-left: 0px;
+  padding-right: 9px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#custom-filler2 {
+  color: #6e738d;
+  padding-left: 3px;
+  padding-right: 9px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#clock\\.nyc,
+#clock\\.ukraine,
+#custom-local-time {
+  padding-left: 5px;
+  padding-right: 5px;
+  font-size: 18px;
+}
+
+#clock\\.nyc {
+  color: #f5c2e7; /* Рожевий для Нью-Йорка */
+}
+
+#clock\\.ukraine {
+  color: #eed49f; /* Жовто-синій для України */
+}
+
+#custom-local-time {
+  color: #8aadf4; /* Синій для локального часу */
+}
+
+/*# sourceMappingURL=style.css.map */
